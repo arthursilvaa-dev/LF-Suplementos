@@ -195,9 +195,13 @@ nav a:hover {
 
 .Categoria img {
     width: 100%;
-    height: 200px;
+    height: 300px;
     object-fit: cover;
     border-radius: 5px;
+}
+.Categoria img:hover {
+    transition: 0.3s;
+    transform: scale(0.9, 0.9);
 }
 
 .Categoria h3 {
