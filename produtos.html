@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Produtos | LF Suplementos</title>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <div class="Logo">
+            <img src="img/logoLF.png" alt="Logo LF Suplementos">
+            <h1>LF Suplementos</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="carrinho.html">Carrinho</a></li>
+                <li><a href="equipe.html">Equipe</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- APRESENTAÇÃO DOS PRODUTOS -->
+    <main>
+
+        <section class="Banner">
+
+            <div class="TextoBanner">
+                <h2>Nossos Produtos</h2>
+
+                <p>
+                    Encontre os melhores suplementos, roupas e acessórios
+                    para acompanhar sua evolução nos treinos.
+                </p>
+
+                <a href="#catalogo" class="Botao">Ver produtos</a>
+            </div>
+
+            <div class="ImagemBanner">
+                <img src="img/banner-academia.jpeg" alt="Ambiente de academia">
+            </div>
+
+        </section>
+
+
+        <!-- CATÁLOGO -->
+        <section class="ProdutosDestaque" id="catalogo">
+
+            <h2>Suplementos</h2>
+
+            <div class="GridProdutos">
+
+                <div class="Produto">
+                    <img src="img/creatina.jpeg" alt="Creatina">
+                    <h3>Creatina Monohidratada</h3>
+                    <p>Creatina para auxiliar no desempenho durante os treinos.</p>
+                    <p><strong>R$ 89,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(1)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/creatina.jpeg" alt="Creatina">
+                    <h3>Creatina Premium</h3>
+                    <p>Suplemento para complementar sua rotina de exercícios.</p>
+                    <p><strong>R$ 109,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(2)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/creatina.jpeg" alt="Creatina">
+                    <h3>Creatina 300g</h3>
+                    <p>Uma opção prática para sua suplementação diária.</p>
+                    <p><strong>R$ 79,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(3)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/whey.jpeg" alt="Whey Protein">
+                    <h3>Whey Protein Concentrado</h3>
+                    <p>Proteína para complementar sua alimentação.</p>
+                    <p><strong>R$ 119,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(4)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/whey.jpeg" alt="Whey Protein">
+                    <h3>Whey Protein Isolado</h3>
+                    <p>Uma opção de proteína para sua rotina.</p>
+                    <p><strong>R$ 159,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(5)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/whey.jpeg" alt="Whey Protein">
+                    <h3>Whey Protein 900g</h3>
+                    <p>Suplemento proteico para o dia a dia.</p>
+                    <p><strong>R$ 139,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(6)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/suplementos.jpeg" alt="Barra de proteína">
+                    <h3>Barra de Proteína Chocolate</h3>
+                    <p>Uma opção prática para consumir durante o dia.</p>
+                    <p><strong>R$ 12,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(7)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/suplementos.jpeg" alt="Barra de proteína">
+                    <h3>Barra de Proteína Morango</h3>
+                    <p>Barra proteica para acompanhar sua rotina.</p>
+                    <p><strong>R$ 12,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(8)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/suplementos.jpeg" alt="Barra de proteína">
+                    <h3>Barra de Proteína Cookies</h3>
+                    <p>Praticidade para seus lanches.</p>
+                    <p><strong>R$ 14,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(9)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+            </div>
+
+
+            <h2>Roupas Fitness</h2>
+
+            <div class="GridProdutos">
+
+                <div class="Produto">
+                    <img src="img/camiseta.jpeg" alt="Camiseta Dry Fit Preta">
+                    <h3>Camiseta Dry Fit Preta</h3>
+                    <p>Conforto e liberdade para seus movimentos.</p>
+                    <p><strong>R$ 59,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(10)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/camisetaBranca.jpeg" alt="Camiseta Dry Fit Branca">
+                    <h3>Camiseta Dry Fit Branca</h3>
+                    <p>Ideal para acompanhar seus treinos.</p>
+                    <p><strong>R$ 59,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(11)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/camisetaCinzaOver.jpeg" alt="Camiseta Dry Fit Cinza Oversized">
+                    <h3>Camiseta Dry Fit Cinza Oversized</h3>
+                    <p>Modelo básico para sua rotina fitness.</p>
+                    <p><strong>R$ 59,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(12)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/shortDuplaCamadaPreto.jpeg" alt="Shorts de Treino (Dupla camada)">
+                    <h3>Shorts de Treino Preto (Dupla camada)</h3>
+                    <p>Praticidade e conforto durante os exercícios.</p>
+                    <p><strong>R$ 49,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(13)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/roupas.jpeg" alt="Shorts fitness">
+                    <h3>Shorts Fitness Cinza</h3>
+                    <p>Uma peça versátil para seus treinos.</p>
+                    <p><strong>R$ 49,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(14)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/roupas.jpeg" alt="Shorts fitness">
+                    <h3>Shorts Fitness Azul</h3>
+                    <p>Conforto para diferentes atividades físicas.</p>
+                    <p><strong>R$ 54,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(15)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/roupas.jpeg" alt="Calça fitness">
+                    <h3>Calça Fitness Preta</h3>
+                    <p>Modelo confortável para seus exercícios.</p>
+                    <p><strong>R$ 89,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(16)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/roupas.jpeg" alt="Calça fitness">
+                    <h3>Calça Fitness Cinza</h3>
+                    <p>Uma opção versátil para o dia a dia.</p>
+                    <p><strong>R$ 89,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(17)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+            </div>
+
+
+            <h2 id="acessorios" >Acessórios</h2>
+
+            <div class="GridProdutos"">
+
+                <div class="Produto">
+                    <img src="img/luvas.jpeg" alt="Luva de terino">
+                    <h3>Luvas de treino</h3>
+                    <p>Acessório para completar seu estilo e facilitar o seu grip nos treinos.</p>
+                    <p><strong>R$ 29,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(18)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/cadernos.jpeg" alt="Cadernos">
+                    <h3>Kit 3 Cadernos + 1 Caneta Premium</h3>
+                    <p>Suas anotações de maneira premium, sempre lembrando de treinar.</p>
+                    <p><strong>R$ 69,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(19)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+                <div class="Produto">
+                    <img src="img/garrafa.jpeg" alt="Garrafa esportiva">
+                    <h3>Garrafa Esportiva</h3>
+                    <p>Praticidade para manter sua hidratação.</p>
+                    <p><strong>R$ 39,90</strong></p>
+                    <button class="Botao" onclick="adicionarAoCarrinho(20)">
+                        Adicionar ao carrinho
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <h2>LF Suplementos</h2>
+
+        <p>Seu objetivo é nossa motivação!</p>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="carrinho.html">Carrinho</a>
+            <a href="equipe.html">Equipe</a>
+        </nav>
+
+        <p>Desenvolvido por: Arthur da Silva | Luis Felipe | Gabriel Melo</p>
+
+        <p>&copy; 2026 LF Suplementos - Todos os direitos reservados.</p>
+
+    </footer>
+
+    <script src="js/carrinho.js"></script>
+
+</body>
+
+</html>
