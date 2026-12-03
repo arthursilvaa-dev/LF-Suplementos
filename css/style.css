@@ -4,6 +4,8 @@
 ======================================== */
 
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
@@ -11,8 +13,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f5f5f5;
     color: #242424;
-    margin: 0;
-    padding: 0;
+   line-height: 1.6;
 }
 
 h1, h2, h3 {
@@ -37,6 +38,10 @@ header {
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
+}
+
+header h1 {
+    margin-bottom: 5px;
 }
 
 .Logo {
@@ -193,6 +198,7 @@ nav a:hover {
     margin: 35px auto;
     max-width: 1100px;
     border-radius: 8px;
+    
 }
 
 .Apresentacao h2 {

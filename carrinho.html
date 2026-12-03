@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="shortcut icon" href="img/logoLF.png" type="image/x-icon">
 
     <title>Meu Carrinho | LF Suplementos</title>
@@ -14,53 +14,75 @@
 
 <body>
 
+    <!-- ========================================
+         CABEÇALHO E MENU
+    ======================================== -->
 
     <header>
 
         <div class="Logo">
             <img src="img/logoLF.png" alt="Logo LF Suplementos">
+            <h1>LF Suplementos</h1>
         </div>
 
         <nav>
-            <a href="index.html">Início</a>
-            <a href="sobre.html">Sobre</a>
-            <a href="produtos.html">Produtos</a>
-            <a href="carrinho.html">Carrinho</a>
-            <a href="equipe.html">Equipe</a>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="carrinho.html">Carrinho</a></li>
+                <li><a href="equipe.html">Equipe</a></li>
+            </ul>
         </nav>
 
     </header>
 
+
+    <!-- ========================================
+         CONTEÚDO PRINCIPAL
+    ======================================== -->
 
     <main>
 
         <section class="Carrinho">
 
             <h1>Meu Carrinho</h1>
+
             <p>Confira os produtos que você escolheu!</p>
 
+
+            <!-- LISTA DE PRODUTOS -->
+
             <div id="listaCarrinho">
+
                 <!-- Os produtos serão exibidos pelo JavaScript -->
+
             </div>
+
+
+            <!-- RESUMO DA COMPRA -->
 
             <div class="ResumoCarrinho">
 
                 <h2>Resumo da Compra</h2>
 
                 <p>
-                    Subtotal:
+                    <span>Subtotal:</span>
                     <span id="subtotal">R$ 0,00</span>
                 </p>
 
                 <p>
-                    Desconto:
+                    <span>Desconto:</span>
                     <span id="desconto">R$ 0,00</span>
                 </p>
 
                 <h3>
-                    Total:
+                    <span>Total:</span>
                     <span id="total">R$ 0,00</span>
                 </h3>
+
+
+                <!-- BOTÕES -->
 
                 <button type="button" onclick="limparCarrinho()">
                     Limpar Carrinho
@@ -76,9 +98,36 @@
 
     </main>
 
+
+    <!-- ========================================
+         RODAPÉ
+    ======================================== -->
+
     <footer>
-        <p>&copy; 2026 LF Suplementos - Todos os direitos reservados.</p>
+
+        <h2>LF Suplementos</h2>
+
+        <p>Força, desempenho e estilo.</p>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="equipe.html">Equipe</a>
+        </nav>
+
+        <p>
+            Desenvolvido por: Arthur da Silva | Luis Felipe | Gabriel Melo
+        </p>
+
+        <p>
+            &copy; 2026 LF Suplementos. Todos os direitos reservados.
+        </p>
+
     </footer>
+
+
+    <!-- JAVASCRIPT DO CARRINHO -->
 
     <script src="js/carrinho.js"></script>
 
