@@ -1,5 +1,7 @@
 
-/* CONFIGURAÇÕES GERAIS */
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
 
 * {
     box-sizing: border-box;
@@ -22,13 +24,15 @@ p {
 }
 
 
-/* CABEÇALHO */
+/* ========================================
+   CABEÇALHO E MENU
+   Utilizado em todas as páginas
+======================================== */
 
 header {
     background-color: #101010;
     color: white;
     padding: 15px 40px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -52,9 +56,6 @@ header {
     font-size: 24px;
 }
 
-
-/* MENU DE NAVEGAÇÃO */
-
 nav ul {
     list-style: none;
     display: flex;
@@ -74,13 +75,16 @@ nav a:hover {
 }
 
 
-/* BANNER PRINCIPAL */
+/* ========================================
+   PÁGINA INICIAL
+======================================== */
+
+/* Banner principal */
 
 .Banner {
     background-color: #242424;
     color: white;
     padding: 50px 40px;
-
     display: flex;
     align-items: center;
     justify-content: space-around;
@@ -109,16 +113,14 @@ nav a:hover {
 }
 
 
-/* BOTÕES */
+/* Botões */
 
 .Botao {
     display: inline-block;
     background-color: #F58236;
     color: white;
-
     padding: 12px 22px;
     border-radius: 5px;
-
     text-decoration: none;
     font-weight: bold;
 }
@@ -128,7 +130,62 @@ nav a:hover {
 }
 
 
-/* APRESENTAÇÃO */
+/* Categorias */
+
+.Categorias {
+    padding: 35px 40px;
+    text-align: center;
+}
+
+.Categorias h2 {
+    margin-bottom: 30px;
+}
+
+.GridCategorias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.Categoria {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.Categoria img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.Categoria img:hover {
+    transition: 0.3s;
+    transform: scale(0.9, 0.9);
+}
+
+.Categoria h3 {
+    margin: 15px 0;
+}
+
+.Categoria a {
+    color: #F58236;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.Categoria a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   PÁGINA SOBRE
+======================================== */
 
 .Apresentacao {
     background-color: white;
@@ -165,61 +222,15 @@ nav a:hover {
     text-decoration: underline;
 }
 
-
-/* CATEGORIAS */
-
-.Categorias {
-    padding: 35px 40px;
-    text-align: center;
-}
-
-.Categorias h2 {
-    margin-bottom: 30px;
-}
-
-.GridCategorias {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-
-    max-width: 1100px;
-    margin: auto;
-}
-
-.Categoria {
-    background-color: white;
-    padding: 15px;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px #ccc;
-}
-
-.Categoria img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 5px;
-}
-.Categoria img:hover {
-    transition: 0.3s;
-    transform: scale(0.9, 0.9);
-}
-
-.Categoria h3 {
-    margin: 15px 0;
-}
-
-.Categoria a {
-    color: #F58236;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.Categoria a:hover {
-    text-decoration: underline;
+.Apresentacao ul {
+    line-height: 2;
+    color: #555;
 }
 
 
-/* PRODUTOS EM DESTAQUE */
+/* ========================================
+   PÁGINA DE PRODUTOS
+======================================== */
 
 .ProdutosDestaque {
     padding: 40px;
@@ -231,7 +242,6 @@ nav a:hover {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
-
     max-width: 1100px;
     margin: 30px auto;
 }
@@ -259,7 +269,9 @@ nav a:hover {
 }
 
 
-/* PÁGINA DO CARRINHO */
+/* ========================================
+   PÁGINA DO CARRINHO
+======================================== */
 
 .Carrinho {
     max-width: 1000px;
@@ -346,8 +358,57 @@ nav a:hover {
 }
 
 
+/* ========================================
+   PÁGINA DA EQUIPE
+======================================== */
 
-/* RODAPÉ */
+.Equipe {
+    padding: 40px;
+    text-align: center;
+}
+
+.Equipe > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.GridEquipe {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.Integrante {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.Integrante img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.Integrante h2 {
+    color: #F58236;
+    margin-top: 15px;
+}
+
+.Integrante p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   RODAPÉ
+   Utilizado em todas as páginas
+======================================== */
 
 footer {
     background-color: #101010;
@@ -380,9 +441,15 @@ footer nav a:hover {
 }
 
 
-/* RESPONSIVIDADE */
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+/* Tablets e telas menores */
 
 @media (max-width: 768px) {
+
+    /* Cabeçalho */
 
     header {
         flex-direction: column;
@@ -394,6 +461,9 @@ footer nav a:hover {
         justify-content: center;
         gap: 15px;
     }
+
+
+    /* Página inicial */
 
     .Banner {
         flex-direction: column;
@@ -409,11 +479,28 @@ footer nav a:hover {
         grid-template-columns: 1fr;
     }
 
+
+    /* Produtos */
+
     .GridProdutos {
         grid-template-columns: repeat(2, 1fr);
     }
 
+
+    /* Equipe */
+
+    .GridEquipe {
+        grid-template-columns: 1fr;
+    }
+
+    .Equipe {
+        padding: 25px 15px;
+    }
+
 }
+
+
+/* Celulares */
 
 @media (max-width: 480px) {
 
