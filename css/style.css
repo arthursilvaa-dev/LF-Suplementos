@@ -259,6 +259,94 @@ nav a:hover {
 }
 
 
+/* PÁGINA DO CARRINHO */
+
+.Carrinho {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.Carrinho h1 {
+    text-align: center;
+}
+
+.Carrinho > p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#listaCarrinho {
+    margin-bottom: 30px;
+}
+
+.item {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.quantidade {
+    margin-top: 10px;
+}
+
+.quantidade button,
+.remover {
+    padding: 7px 12px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.remover {
+    background-color: #F58236;
+    color: white;
+}
+
+.ResumoCarrinho {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.ResumoCarrinho h2 {
+    margin-bottom: 20px;
+}
+
+.ResumoCarrinho p {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+
+.ResumoCarrinho h3 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.ResumoCarrinho button {
+    background-color: #F58236;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 15px 10px 0 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.ResumoCarrinho button:hover,
+.remover:hover {
+    background-color: #d96b25;
+}
+
+
+
 /* RODAPÉ */
 
 footer {
